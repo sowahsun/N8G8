@@ -1,5 +1,33 @@
 [
   {
+    "name": "[FongMi-v5.9.8] leanback-arm64_v8a.apk",
+    "type": "release_asset",
+    "path": "Releases/FongMi-v5.9.8/leanback-arm64_v8a.apk",
+    "time": "2026-12-22T02:32:46Z",
+    "url": "https://github.com/sowahsun/N8G8/releases/download/FongMi-v5.9.8/leanback-arm64_v8a.apk"
+  },
+  {
+    "name": "[FongMi-v5.9.8] leanback-armeabi_v7a.apk",
+    "type": "release_asset",
+    "path": "Releases/FongMi-v5.9.8/leanback-armeabi_v7a.apk",
+    "time": "2026-12-22T02:32:49Z",
+    "url": "https://github.com/sowahsun/N8G8/releases/download/FongMi-v5.9.8/leanback-armeabi_v7a.apk"
+  },
+  {
+    "name": "[FongMi-v5.9.8] mobile-arm64_v8a.apk",
+    "type": "release_asset",
+    "path": "Releases/FongMi-v5.9.8/mobile-arm64_v8a.apk",
+    "time": "2026-12-22T02:32:53Z",
+    "url": "https://github.com/sowahsun/N8G8/releases/download/FongMi-v5.9.8/mobile-arm64_v8a.apk"
+  },
+  {
+    "name": "[FongMi-v5.9.8] mobile-armeabi_v7a.apk",
+    "type": "release_asset",
+    "path": "Releases/FongMi-v5.9.8/mobile-armeabi_v7a.apk",
+    "time": "2026-12-22T02:32:58Z",
+    "url": "https://github.com/sowahsun/N8G8/releases/download/FongMi-v5.9.8/mobile-armeabi_v7a.apk"
+  },
+  {
     "name": "[FongMi-v5.9.7] leanback-arm64_v8a.apk",
     "type": "release_asset",
     "path": "Releases/FongMi-v5.9.7/leanback-arm64_v8a.apk",
